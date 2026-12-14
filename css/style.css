@@ -188,8 +188,7 @@ button {
 /*                               Home Section                          */
 /* =================================================================== */
 .home {
-  margin: 400px auto 0px;
-  height: 70vh;
+  margin: 400px auto 200px;  
   padding-inline: 24px;
 }
 .hero-section .product-image {
@@ -406,7 +405,6 @@ button {
 
 .customer-reviews {
   padding-block: 48px;
-  height: 75vh;
 }
 .load-more-btn {
   text-align: center;
